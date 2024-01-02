@@ -1,0 +1,1 @@
+Both `Lock screen` and `Suspend` leads to database of passphrases to be locked.
